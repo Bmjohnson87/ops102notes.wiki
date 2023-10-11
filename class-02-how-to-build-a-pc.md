@@ -15,3 +15,6 @@
 
 ## Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
 I would have to explain in hands on with a part by walk through. Similar to the course I am currently taking.
+
+
+# Things I would like to know more about
