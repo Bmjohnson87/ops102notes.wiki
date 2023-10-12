@@ -15,4 +15,7 @@
 - open a terminal window 
 - then enter the command, sudo apt update && sudo apt upgrade -y, to update.
 
+### Things I want to know more about
+-Ubuntu project's commitment to the principles of open-source software development
+
 
