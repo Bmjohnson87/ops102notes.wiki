@@ -11,7 +11,7 @@
 ## What is the Ubuntu GNOME Shell?
 - it is a graphical display of the GNOME desktop environment
 
-##How do I install software from the command line?
+## How do I install software from the command line?
 - open a terminal window 
 - then enter the command, sudo apt update && sudo apt upgrade -y, to update.
 
