@@ -15,6 +15,12 @@ https://www.lifewire.com/command-prompt-2625840
 - power user
 
 ## What are some of the most commonly used commands?
+
+
+
+
+
+
 -chdsk, copy, ftp,del, format, ping, attrib, net, dir, help, shutdown
 
 ## What is Windows Power Shell?
@@ -27,3 +33,5 @@ Windows Terminal <https://www.lifewire.com/windows-terminal-4779951> is another 
 
 
 ###https://www.lifewire.com/command-prompt-2625840
+
+## Things I want to know more about
