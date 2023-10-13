@@ -24,3 +24,5 @@ it lets users install open source firmware
 
 ## Does the WRT54GL model still get updates from Linksys?
 - it has occasional updates
+
+# Things I want to know more about
